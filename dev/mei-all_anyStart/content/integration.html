@@ -10,7 +10,7 @@
       <meta name="author" content="Stefan Münnich">
       <meta name="subject" content="Documentation for the Music Encoding Initiative (MEI) Data Model">
       <meta name="keywords" content="Music Encoding, MEI, Digital Humanities, Musicology, Music Librarianship, Music Information Retrieval">
-      <meta name="date" content="2026-11-27">
+      <meta name="date" content="2026-12-14">
       <meta name="generator" content="MEI XSLT stylesheets">
       <meta name="DC.Title" content="Music Encoding Initiative Guidelines">
       <meta name="DC.description" content="A customization allowing any MEI element as root element, e.g., suited for validating MEI chunks.">
@@ -83,13 +83,44 @@
                      
                      <p>In order to use Scalable Vector Graphics (SVG) in MEI, a new <em>module</em> needs to be
                         compiled into ODD (see <a class="link_ptr chapterLink" title="Customizing MEI" href="../content/introduction.html#meiCustomization">1.3.5 Customizing MEI</a> for an
-                        introduction on how to do that). In order to do that, you need to enter the
-                        following <a class="link_odd_elementSpec" href="https://tei-c.org/release/doc/tei-p5-doc/en/html/ref-moduleRef.html">&lt;tei:moduleRef&gt;</a> into the <a class="link_odd_elementSpec" href="https://tei-c.org/release/doc/tei-p5-doc/en/html/ref-schemaSpec.html">&lt;tei:schemaSpec&gt;</a> of your ODD file:</p>
+                        introduction on how to do that). The customizations <em class="mentioned">mei-all</em>,
+                        <em class="mentioned">mei-all_anyStart</em>, <em class="mentioned">mei-CMN</em>, <em class="mentioned">mei-Mensural</em> and
+                        <em class="mentioned">mei-Neumes</em> (see <a class="link_ptr chapterLink" title="MEI Customizations" href="../content/introduction.html#meiCustomizations">1.3.4 MEI Customizations</a>) already include
+                        SVG. They all reference the same definition, which is kept in
+                        the file <span class="ident">source/svg/svg-include.xml</span>, by entering the
+                        following <a class="link_odd_elementSpec" href="https://tei-c.org/release/doc/tei-p5-doc/en/html/ref-specGrpRef.html">&lt;tei:specGrpRef&gt;</a> into the <a class="link_odd_elementSpec" href="https://tei-c.org/release/doc/tei-p5-doc/en/html/ref-schemaSpec.html">&lt;tei:schemaSpec&gt;</a> of the ODD file:</p>
                      
                      <p>
                         
                         <figure class="figure specPage">
-                           <div id="d19e27384" xml:space="preserve" class="pre code egXML_feasible">
+                           <div id="d19e27400" xml:space="preserve" class="pre code egXML_feasible">
+                              <code>
+                                 
+                                 
+                                 
+                                 <div class="indent indent1"><span data-indentation="1" class="element">&lt;specGrpRef <span class="attribute">xmlns=</span><span class="attributevalue">"http://www.tei-c.org/ns/1.0"</span> <span class="attribute">target=</span><span class="attributevalue">"../source/svg/svg-include.xml"</span>/&gt;</span></div>
+                                 
+                                 
+                                 
+                                 </code>
+                              
+                              </div>
+                           <figcaption class="figure-caption">Listing 518. </figcaption>
+                        </figure>
+                        </p>
+                     
+                     <p>The same <a class="link_odd_elementSpec" href="https://tei-c.org/release/doc/tei-p5-doc/en/html/ref-specGrpRef.html">&lt;tei:specGrpRef&gt;</a> can be used in your own customization,
+                        as long as it is stored in the <span class="ident">customizations</span> folder of
+                        the MEI repository or another folder on the same level: the location of the SVG
+                        schema given in <span class="ident">svg-include.xml</span> is resolved relative to
+                        the customization, not relative to <span class="ident">svg-include.xml</span>. For
+                        a customization stored elsewhere, enter the following <a class="link_odd_elementSpec" href="https://tei-c.org/release/doc/tei-p5-doc/en/html/ref-moduleRef.html">&lt;tei:moduleRef&gt;</a> into the <a class="link_odd_elementSpec" href="https://tei-c.org/release/doc/tei-p5-doc/en/html/ref-schemaSpec.html">&lt;tei:schemaSpec&gt;</a> of your ODD file
+                        instead:</p>
+                     
+                     <p>
+                        
+                        <figure class="figure specPage">
+                           <div id="d19e27433" xml:space="preserve" class="pre code egXML_feasible">
                               <code>
                                  
                                  
@@ -110,12 +141,11 @@
                                  </code>
                               
                               </div>
-                           <figcaption class="figure-caption">Listing 518. </figcaption>
+                           <figcaption class="figure-caption">Listing 519. </figcaption>
                         </figure>
                         </p>
                      
-                     <p>With this addition, which can be added to any of the provided customizations of
-                        MEI (see <a class="link_ptr chapterLink" title="MEI Customizations" href="../content/introduction.html#meiCustomizations">1.3.4 MEI Customizations</a>), the <a class="link_ref link_external" href="https://www.w3.org/TR/SVG11/struct.html#SVGElement">&lt;svg&gt;</a>
+                     <p>With either addition, the <a class="link_ref link_external" href="https://www.w3.org/TR/SVG11/struct.html#SVGElement">&lt;svg&gt;</a>
                         element becomes available everywhere `model.graphicLike` (<abbr>i.e.</abbr>, the <a class="link_odd link_odd_elementSpec" href="../elements/graphic.html">&lt;graphic&gt;</a> element) is currently allowed, that is: inside of <a class="link_odd link_odd_elementSpec" href="../elements/fig.html">&lt;fig&gt;</a>, <a class="link_odd link_odd_elementSpec" href="../elements/incip.html">&lt;incip&gt;</a>, <a class="link_odd link_odd_elementSpec" href="../elements/surface.html">&lt;surface&gt;</a>, and <a class="link_odd link_odd_elementSpec" href="../elements/zone.html">&lt;zone&gt;</a>.</p>
                      
                      <p> In the following example, an <a class="link_ref link_external" href="https://www.w3.org/TR/SVG11/paths.html#PathElement">&lt;svg:path&gt;</a> element is inserted into a <a class="link_odd link_odd_elementSpec" href="../elements/surface.html">&lt;surface&gt;</a>. It would now be possible for measures or other music features to
@@ -126,7 +156,7 @@
                      <p>
                         
                         <figure class="figure specPage">
-                           <div id="d19e27442" xml:space="preserve" class="pre code egXML_feasible">
+                           <div id="d19e27489" xml:space="preserve" class="pre code egXML_feasible">
                               <code>
                                  
                                  
@@ -148,7 +178,7 @@
                                  </code>
                               
                               </div>
-                           <figcaption class="figure-caption">Listing 519. </figcaption>
+                           <figcaption class="figure-caption">Listing 520. </figcaption>
                         </figure>
                         </p>
                      
@@ -185,7 +215,7 @@
                         <p>
                            
                            <figure class="figure specPage">
-                              <div id="d19e27493" xml:space="preserve" class="pre code egXML_feasible">
+                              <div id="d19e27540" xml:space="preserve" class="pre code egXML_feasible">
                                  <code>
                                     
                                     
@@ -217,7 +247,7 @@
                                     </code>
                                  
                                  </div>
-                              <figcaption class="figure-caption">Listing 520. </figcaption>
+                              <figcaption class="figure-caption">Listing 521. </figcaption>
                            </figure>
                            </p>
                         
@@ -232,7 +262,7 @@
                         <p>
                            
                            <figure class="figure specPage">
-                              <div id="d19e27532" xml:space="preserve" class="pre code egXML_feasible">
+                              <div id="d19e27579" xml:space="preserve" class="pre code egXML_feasible">
                                  <code>
                                     
                                     
@@ -253,7 +283,7 @@
                                     </code>
                                  
                                  </div>
-                              <figcaption class="figure-caption">Listing 521. </figcaption>
+                              <figcaption class="figure-caption">Listing 522. </figcaption>
                            </figure>
                            </p>
                         </div>
@@ -272,7 +302,7 @@
                         <p>
                            
                            <figure class="figure specPage">
-                              <div id="d19e27560" xml:space="preserve" class="pre code egXML_feasible">
+                              <div id="d19e27607" xml:space="preserve" class="pre code egXML_feasible">
                                  <code>
                                     
                                     
@@ -307,7 +337,7 @@
                                     </code>
                                  
                                  </div>
-                              <figcaption class="figure-caption">Listing 522. </figcaption>
+                              <figcaption class="figure-caption">Listing 523. </figcaption>
                            </figure>
                            </p>
                         
@@ -318,7 +348,7 @@
                         <p>
                            
                            <figure class="figure specPage">
-                              <div id="d19e27576" xml:space="preserve" class="pre code egXML_feasible">
+                              <div id="d19e27623" xml:space="preserve" class="pre code egXML_feasible">
                                  <code>
                                     
                                     
@@ -353,7 +383,7 @@
                                     </code>
                                  
                                  </div>
-                              <figcaption class="figure-caption">Listing 523. </figcaption>
+                              <figcaption class="figure-caption">Listing 524. </figcaption>
                            </figure>
                            </p>
                         </div>
@@ -379,7 +409,7 @@
                         <p>
                            
                            <figure class="figure specPage">
-                              <div id="d19e27637" xml:space="preserve" class="pre code egXML_feasible">
+                              <div id="d19e27684" xml:space="preserve" class="pre code egXML_feasible">
                                  <code>
                                     
                                     
@@ -416,7 +446,7 @@
                                     </code>
                                  
                                  </div>
-                              <figcaption class="figure-caption">Listing 524. </figcaption>
+                              <figcaption class="figure-caption">Listing 525. </figcaption>
                            </figure>
                            </p>
                         
@@ -433,7 +463,7 @@
                         <p>
                            
                            <figure class="figure specPage">
-                              <div id="d19e27662" xml:space="preserve" class="pre code egXML_feasible">
+                              <div id="d19e27709" xml:space="preserve" class="pre code egXML_feasible">
                                  <code>
                                     
                                     
@@ -449,7 +479,7 @@
                                     </code>
                                  
                                  </div>
-                              <figcaption class="figure-caption">Listing 525. </figcaption>
+                              <figcaption class="figure-caption">Listing 526. </figcaption>
                            </figure>
                            </p>
                         </div>
@@ -467,7 +497,7 @@
                         <p>
                            
                            <figure class="figure specPage">
-                              <div id="d19e27680" xml:space="preserve" class="pre code egXML_feasible">
+                              <div id="d19e27727" xml:space="preserve" class="pre code egXML_feasible">
                                  <code>
                                     
                                     
@@ -510,7 +540,7 @@
                                     </code>
                                  
                                  </div>
-                              <figcaption class="figure-caption">Listing 526. </figcaption>
+                              <figcaption class="figure-caption">Listing 527. </figcaption>
                            </figure>
                            </p>
                         </div>
@@ -518,7 +548,7 @@
                   </section>
             </div>
             <div class="column col-4 hide-md">
-               <div id="guidelinesVersion"><span class="versionLabel">MEI Version: </span><span id="versionID">6.0-dev+anyStart</span><span class="gitLink">(<a href="https://github.com/music-encoding/music-encoding/commit/9b0a3fe437eba210e542632efcf136503365687a" target="_blank" rel="noopener noreferrer">#9b0a3fe</a>)</span></div>
+               <div id="guidelinesVersion"><span class="versionLabel">MEI Version: </span><span id="versionID">6.0-dev+anyStart</span><span class="gitLink">(<a href="https://github.com/music-encoding/music-encoding/commit/f50009bb1b55fd6dfc5b6ce81ee8ddf903c718c4" target="_blank" rel="noopener noreferrer">#f50009b</a>)</span></div>
                <form>
                   <div class="search_group"><input name="q" id="search_input" class="search_input" title="At least 3 characters" type="text"><button type="submit" id="submitSearchButtonSide" class="search_button"><span class="search_icon">⚲</span></button></div>
                </form>

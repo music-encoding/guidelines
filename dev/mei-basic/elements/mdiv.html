@@ -8,7 +8,7 @@
       <meta name="author" content="Johannes Kepper">
       <meta name="subject" content="Documentation for the Music Encoding Initiative (MEI) Data Model">
       <meta name="keywords" content="Music Encoding, MEI, Digital Humanities, Musicology, Music Librarianship, Music Information Retrieval">
-      <meta name="date" content="2026-11-27">
+      <meta name="date" content="2026-12-14">
       <meta name="generator" content="MEI XSLT stylesheets">
       <meta name="DC.Title" content="Music Encoding Initiative Guidelines">
       <meta name="DC.description" content="A customization optimized for interchange and interoperability.">
@@ -74,7 +74,7 @@
                               <div class="classItem attributeDef">
                                  <div class="desc"><span class="ident attribute" title="Provides a number-like designation that indicates an element's position in a sequence of similar elements. May not contain space characters.">@n</span><span class="attributeUsage">(optional)</span><span class="attributeDesc desc">Provides a number-like designation that indicates an element's position in a sequence
                                        of similar elements. May not contain space characters.</span><span class="attributeValues">
-                                       Value conforms to <span class="datatypeUnsupported">unsupported datatype construct: ref</span>.
+                                       Value conforms to <a class="link_odd link_odd_dataType" href="../data-types/data.WORD.html">data.WORD</a>.
                                        </span></div>
                                  <div class="breadcrumb"><span class="step start">&lt;mdiv&gt;</span><span class="step">direct children</span><span class="step end">@n</span></div>
                               </div>
@@ -99,7 +99,7 @@
                                  <div class="classContent">
                                     <div class="def"><span class="desc"><span class="ident attribute" title="Provides a number-like designation that indicates an element's position in a sequence of similar elements. May not contain space characters.">@n</span><span class="attributeUsage">(optional)</span><span class="attributeDesc desc">Provides a number-like designation that indicates an element's position in a sequence
                                              of similar elements. May not contain space characters.</span><span class="attributeValues">
-                                             Value conforms to <span class="datatypeUnsupported">unsupported datatype construct: ref</span>.
+                                             Value conforms to <a class="link_odd link_odd_dataType" href="../data-types/data.WORD.html">data.WORD</a>.
                                              </span></span></div>
                                  </div>
                               </div>
@@ -173,7 +173,7 @@
                                              </span></span></div>
                                     <div class="def"><span class="desc"><span class="ident attribute" title="Provides a number-like designation that indicates an element's position in a sequence of similar elements. May not contain space characters.">@n</span><span class="attributeUsage">(optional)</span><span class="attributeDesc desc">Provides a number-like designation that indicates an element's position in a sequence
                                              of similar elements. May not contain space characters.</span><span class="attributeValues">
-                                             Value conforms to <span class="datatypeUnsupported">unsupported datatype construct: ref</span>.
+                                             Value conforms to <a class="link_odd link_odd_dataType" href="../data-types/data.WORD.html">data.WORD</a>.
                                              </span></span></div>
                                     <div class="def"><span class="desc"><span class="ident attribute" title="Designation which characterizes the element in some sense, using any convenient classification scheme or typology that employs single-token labels.">@type</span><span class="attributeUsage">(optional)</span><span class="attributeDesc desc">Designation which characterizes the element in some sense, using any convenient
                                              classification scheme or typology that employs single-token labels.</span><span class="attributeValues">
@@ -202,13 +202,14 @@
                               <li class="tab-item"><a data-display="containedBy_class" id="containedBy_class_tab" href="#containedBy_class_tab" class="displayTab">by class</a></li>
                               <li class="tab-item"><a data-display="containedBy_module" id="containedBy_module_tab" href="#containedBy_module_tab" class="displayTab">by module</a></li>
                            </ul>
-                           <div id="containedBy_compact" class="facetTabbedContent compact active" data-label="compact"><a class="link_odd link_odd_elementSpec" href="../elements/body.html" title="Contains the whole of a single musical text, excluding any front or back matter.">&lt;body&gt;</a></div>
+                           <div id="containedBy_compact" class="facetTabbedContent compact active" data-label="compact"><a class="link_odd link_odd_elementSpec" href="../elements/body.html" title="Contains the whole of a single musical text, excluding any front or back matter.">&lt;body&gt;</a>, <a class="link_odd link_odd_elementSpec" href="../elements/mdiv.html" title="(musical division) – Contains a subdivision of the body of a musical text.">&lt;mdiv&gt;</a></div>
                            <div id="containedBy_class" class="facetTabbedContent class" data-label="by class">
                               <div class="classBox" title="model.mdivLike">
                                  <div class="classHeading"><label class="classLabel"><a class="link_odd link_odd_modelClass" href="../model-classes/model.mdivLike.html">model.mdivLike</a></label><span class="classDesc">(MEI.shared) Groups elements used to represent generic structural divisions of music
                                        notation.</span></div>
                                  <div class="classContent">
                                     <div class="def"><span class="ident" title="Contains the whole of a single musical text, excluding any front or back matter."><a class="link_odd link_odd_elementSpec" href="../elements/body.html">&lt;body&gt;</a></span><span class="desc">Contains the whole of a single musical text, excluding any front or back matter.</span></div>
+                                    <div class="def"><span class="ident" title="(musical division) – Contains a subdivision of the body of a musical text."><a class="link_odd link_odd_elementSpec" href="../elements/mdiv.html">&lt;mdiv&gt;</a></span><span class="desc">(musical division) – Contains a subdivision of the body of a musical text.</span></div>
                                  </div>
                               </div>
                            </div>
@@ -217,6 +218,7 @@
                                  <div class="classHeading"><label class="classLabel">MEI.shared</label><span class="classDesc"></span></div>
                                  <div class="classContent">
                                     <div class="def"><span class="ident" title="Contains the whole of a single musical text, excluding any front or back matter."><a class="link_odd link_odd_elementSpec" href="../elements/body.html">&lt;body&gt;</a></span><span class="desc">Contains the whole of a single musical text, excluding any front or back matter.</span></div>
+                                    <div class="def"><span class="ident" title="(musical division) – Contains a subdivision of the body of a musical text."><a class="link_odd link_odd_elementSpec" href="../elements/mdiv.html">&lt;mdiv&gt;</a></span><span class="desc">(musical division) – Contains a subdivision of the body of a musical text.</span></div>
                                  </div>
                               </div>
                            </div>
@@ -224,16 +226,46 @@
                      </div>
                      <div id="mayContain" class="facet mayContain">
                         <div class="label">May Contain</div>
-                        <div class="statement text">
-                           – <span class="emptyStatement">(<em>&lt;mdiv&gt; may not have child elements</em>)</span></div>
+                        <div class="statement classes">
+                           <ul class="tab">
+                              <li class="tab-item"><a data-display="mayContain_compact" id="mayContain_compact_tab" href="#mayContain_compact_tab" class="displayTab active">compact</a></li>
+                              <li class="tab-item"><a data-display="mayContain_class" id="mayContain_class_tab" href="#mayContain_class_tab" class="displayTab">by class</a></li>
+                              <li class="tab-item"><a data-display="mayContain_module" id="mayContain_module_tab" href="#mayContain_module_tab" class="displayTab">by module</a></li>
+                           </ul>
+                           <div id="mayContain_compact" class="facetTabbedContent compact active" data-label="compact"><a class="link_odd link_odd_elementSpec" href="../elements/mdiv.html" title="(musical division) – Contains a subdivision of the body of a musical text.">&lt;mdiv&gt;</a>, <a class="link_odd link_odd_elementSpec" href="../elements/score.html" title="Full score view of the musical content.">&lt;score&gt;</a></div>
+                           <div id="mayContain_class" class="facetTabbedContent class" data-label="by class">
+                              <div class="classBox" title="model.mdivLike">
+                                 <div class="classHeading"><label class="classLabel"><a class="link_odd link_odd_modelClass" href="../model-classes/model.mdivLike.html">model.mdivLike</a></label><span class="classDesc">(MEI.shared) Groups elements used to represent generic structural divisions of music
+                                       notation.</span></div>
+                                 <div class="classContent">
+                                    <div class="def"><span class="ident" title="(musical division) – Contains a subdivision of the body of a musical text."><a class="link_odd link_odd_elementSpec" href="../elements/mdiv.html">&lt;mdiv&gt;</a></span><span class="desc"><span class="desc">(musical division) – Contains a subdivision of the body of a musical text.</span></span></div>
+                                 </div>
+                              </div>
+                              <div class="classBox" title="model.scoreLike">
+                                 <div class="classHeading"><label class="classLabel"><a class="link_odd link_odd_modelClass" href="../model-classes/model.scoreLike.html">model.scoreLike</a></label><span class="classDesc">(MEI.shared) Groups elements that represent a score.</span></div>
+                                 <div class="classContent">
+                                    <div class="def"><span class="ident" title="Full score view of the musical content."><a class="link_odd link_odd_elementSpec" href="../elements/score.html">&lt;score&gt;</a></span><span class="desc"><span class="desc">Full score view of the musical content.</span></span></div>
+                                 </div>
+                              </div>
+                           </div>
+                           <div id="mayContain_module" class="facetTabbedContent module" data-label="by module">
+                              <div class="classBox" title="MEI.shared">
+                                 <div class="classHeading"><label class="classLabel">MEI.shared</label><span class="classDesc"></span></div>
+                                 <div class="classContent">
+                                    <div class="def"><span class="ident" title="(musical division) – Contains a subdivision of the body of a musical text."><a class="link_odd link_odd_elementSpec" href="../elements/mdiv.html">&lt;mdiv&gt;</a></span><span class="desc"><span class="desc">(musical division) – Contains a subdivision of the body of a musical text.</span></span></div>
+                                    <div class="def"><span class="ident" title="Full score view of the musical content."><a class="link_odd link_odd_elementSpec" href="../elements/score.html">&lt;score&gt;</a></span><span class="desc"><span class="desc">Full score view of the musical content.</span></span></div>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
                      </div>
                      <div id="remarks" class="facet remarks">
                         <div class="label">Remarks</div>
                         <div class="statement remarks">
                            
-                           <p>The <a class="link_odd link_odd_elementSpec" href="../elements/mdiv.html">&lt;mdiv&gt;</a> element may be recursively nested in
-                              order to represent music which exhibits this kind of structure. For example,
-                              an opera is normally divided into acts, which are in turn divided into scenes.</p>
+                           <p>The <a class="link_odd link_odd_elementSpec" href="../elements/mdiv.html">&lt;mdiv&gt;</a> element may be recursively nested in order to represent music which exhibits this
+                              kind of structure. For example, an opera is normally divided into acts, which are
+                              in turn divided into scenes.</p>
                            </div>
                      </div>
                      <div id="declaration" class="facet declaration">
@@ -245,8 +277,8 @@
                                     <div class="indent indent2"><span data-indentation="2" class="element">&lt;classes&gt;</span><div class="indent indent3"><span data-indentation="3" class="element">&lt;memberOf <span class="attribute">key=</span><span class="attributevalue">"<a class="link_odd link_odd_attClass" href="../attribute-classes/att.common.html">att.common</a>"</span>/&gt;</span></div>
                                        <div class="indent indent3"><span data-indentation="3" class="element">&lt;memberOf <span class="attribute">key=</span><span class="attributevalue">"<a class="link_odd link_odd_attClass" href="../attribute-classes/att.mdiv.ges.html">att.mdiv.ges</a>"</span>/&gt;</span></div>
                                        <div class="indent indent3"><span data-indentation="3" class="element">&lt;memberOf <span class="attribute">key=</span><span class="attributevalue">"<a class="link_odd link_odd_modelClass" href="../model-classes/model.mdivLike.html">model.mdivLike</a>"</span>/&gt;</span></div><span data-indentation="2" class="element">&lt;/classes&gt;</span></div>
-                                    <div class="indent indent2"><span data-indentation="2" class="element">&lt;content&gt;</span><div class="indent indent3"><span data-indentation="3" class="element">&lt;choice&gt;</span><div class="indent indent4"><span data-indentation="4" class="element">&lt;ref <span class="attribute">name=</span><span class="attributevalue">"<a class="link_odd link_odd_modelClass" href="../model-classes/model.scoreLike.html">model.scoreLike</a>"</span>/&gt;</span></div>
-                                          <div class="indent indent4"><span data-indentation="4" class="element">&lt;zeroOrMore&gt;</span><div class="indent indent5"><span data-indentation="5" class="element">&lt;ref <span class="attribute">name=</span><span class="attributevalue">"<a class="link_odd link_odd_modelClass" href="../model-classes/model.mdivLike.html">model.mdivLike</a>"</span>/&gt;</span></div><span data-indentation="4" class="element">&lt;/zeroOrMore&gt;</span></div><span data-indentation="3" class="element">&lt;/choice&gt;</span></div><span data-indentation="2" class="element">&lt;/content&gt;</span></div>
+                                    <div class="indent indent2"><span data-indentation="2" class="element">&lt;content&gt;</span><div class="indent indent3"><span data-indentation="3" class="element">&lt;alternate <span class="attribute">minOccurs=</span><span class="attributevalue">"1"</span> <span class="attribute">maxOccurs=</span><span class="attributevalue">"1"</span>&gt;</span><div class="indent indent4"><span data-indentation="4" class="element">&lt;classRef <span class="attribute">key=</span><span class="attributevalue">"model.scoreLike"</span>/&gt;</span></div>
+                                          <div class="indent indent4"><span data-indentation="4" class="element">&lt;classRef <span class="attribute">key=</span><span class="attributevalue">"model.mdivLike"</span> <span class="attribute">minOccurs=</span><span class="attributevalue">"0"</span> <span class="attribute">maxOccurs=</span><span class="attributevalue">"unbounded"</span>/&gt;</span></div><span data-indentation="3" class="element">&lt;/alternate&gt;</span></div><span data-indentation="2" class="element">&lt;/content&gt;</span></div>
                                     <div class="indent indent2"><span data-indentation="2" class="element">&lt;attList <span class="attribute">org=</span><span class="attributevalue">"group"</span>&gt;</span><div class="indent indent3"><span data-indentation="3" class="element">&lt;attDef <span class="attribute">ident=</span><span class="attributevalue">"n"</span> <span class="attribute">usage=</span><span class="attributevalue">"opt"</span>&gt;</span>
                                           
                                           <div class="indent indent4"><span data-indentation="4" class="element">&lt;desc&gt;</span>Provides a number-like designation that indicates an element's position in a sequence
@@ -254,14 +286,14 @@
                                           
                                           <div class="indent indent4"><span data-indentation="4" class="element">&lt;datatype <span class="attribute">maxOccurs=</span><span class="attributevalue">"1"</span> <span class="attribute">minOccurs=</span><span class="attributevalue">"1"</span>&gt;</span>
                                              
-                                             <div class="indent indent5"><span data-indentation="5" class="element">&lt;ref <span class="attribute">name=</span><span class="attributevalue">"<a class="link_odd link_odd_dataType" href="../data-types/data.WORD.html">data.WORD</a>"</span>/&gt;</span></div>
+                                             <div class="indent indent5"><span data-indentation="5" class="element">&lt;dataRef <span class="attribute">key=</span><span class="attributevalue">"<a class="link_odd link_odd_dataType" href="../data-types/data.WORD.html">data.WORD</a>"</span>/&gt;</span></div>
                                              <span data-indentation="4" class="element">&lt;/datatype&gt;</span></div>
                                           <span data-indentation="3" class="element">&lt;/attDef&gt;</span></div><span data-indentation="2" class="element">&lt;/attList&gt;</span></div>
                                     <div class="indent indent2"><span data-indentation="2" class="element">&lt;remarks&gt;</span>
                                        
-                                       <div class="indent indent3"><span data-indentation="3" class="element">&lt;p&gt;</span>The <span data-indentation="4" class="element">&lt;gi <span class="attribute">scheme=</span><span class="attributevalue">"MEI"</span>&gt;</span>mdiv<span data-indentation="4" class="element">&lt;/gi&gt;</span> element may be recursively nested in
-                                          order to represent music which exhibits this kind of structure. For example,
-                                          an opera is normally divided into acts, which are in turn divided into scenes.<span data-indentation="3" class="element">&lt;/p&gt;</span></div>
+                                       <div class="indent indent3"><span data-indentation="3" class="element">&lt;p&gt;</span>The <span data-indentation="4" class="element">&lt;gi <span class="attribute">scheme=</span><span class="attributevalue">"MEI"</span>&gt;</span>mdiv<span data-indentation="4" class="element">&lt;/gi&gt;</span> element may be recursively nested in order to represent music which exhibits this
+                                          kind of structure. For example, an opera is normally divided into acts, which are
+                                          in turn divided into scenes.<span data-indentation="3" class="element">&lt;/p&gt;</span></div>
                                        <span data-indentation="2" class="element">&lt;/remarks&gt;</span></div><span data-indentation="1" class="element">&lt;/elementSpec&gt;</span></div></code></div>
                         </div>
                      </div>
@@ -269,7 +301,7 @@
                </section>
             </div>
             <div class="column col-4 hide-md">
-               <div id="guidelinesVersion"><span class="versionLabel">MEI Version: </span><span id="versionID">6.0-dev+basic</span><span class="gitLink">(<a href="https://github.com/music-encoding/music-encoding/commit/9b0a3fe437eba210e542632efcf136503365687a" target="_blank" rel="noopener noreferrer">#9b0a3fe</a>)</span></div>
+               <div id="guidelinesVersion"><span class="versionLabel">MEI Version: </span><span id="versionID">6.0-dev+basic</span><span class="gitLink">(<a href="https://github.com/music-encoding/music-encoding/commit/f50009bb1b55fd6dfc5b6ce81ee8ddf903c718c4" target="_blank" rel="noopener noreferrer">#f50009b</a>)</span></div>
                <form>
                   <div class="search_group"><input name="q" id="search_input" class="search_input" title="At least 3 characters" type="text"><button type="submit" id="submitSearchButtonSide" class="search_button"><span class="search_icon">⚲</span></button></div>
                </form>

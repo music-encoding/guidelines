@@ -8,7 +8,7 @@
       <meta name="author" content="Johannes Kepper">
       <meta name="subject" content="Documentation for the Music Encoding Initiative (MEI) Data Model">
       <meta name="keywords" content="Music Encoding, MEI, Digital Humanities, Musicology, Music Librarianship, Music Information Retrieval">
-      <meta name="date" content="2026-11-27">
+      <meta name="date" content="2026-12-14">
       <meta name="generator" content="MEI XSLT stylesheets">
       <meta name="DC.Title" content="Music Encoding Initiative Guidelines">
       <meta name="DC.description" content="A customization optimized for interchange and interoperability.">
@@ -37,9 +37,8 @@
                   <h2 id="fermata">&lt;fermata&gt;</h2>
                   <div class="specs">
                      <div class="desc">An indication placed over a note or rest to indicate that it should be held longer
-                        than its
-                        written value. May also occur over a bar line to indicate the end of a phrase or section.
-                        Sometimes called a 'hold' or 'pause'.
+                        than its written value. May also occur over a bar line to indicate the end of a phrase
+                        or section. Sometimes called a 'hold' or 'pause'.
                         <div class="chapterLinksBox"><a class="chapterLink" href="../content/introduction.html#aboutVersion5_1" title="1.1.2 About version 5.1">1.1.2 About version 5.1</a>, <a class="chapterLink" href="../content/cmn.html#cmnRestsMRest" title="2.2.5.3.1 Measure Rests">2.2.5.3.1 Measure Rests</a>, <a class="chapterLink" href="../content/cmn.html#cmnArtic" title="2.3.6 Articulation and Performance Instructions in CMN">2.3.6 Articulation and Performance Instructions in CMN</a>, <a class="chapterLink" href="../content/cmn.html#cmnFermata" title="2.3.6.4 Fermata">2.3.6.4 Fermata</a></div>
                      </div>
                      <div id="module" class="facet module">
@@ -499,19 +498,30 @@
                               <li class="tab-item"><a data-display="containedBy_class" id="containedBy_class_tab" href="#containedBy_class_tab" class="displayTab">by class</a></li>
                               <li class="tab-item"><a data-display="containedBy_module" id="containedBy_module_tab" href="#containedBy_module_tab" class="displayTab">by module</a></li>
                            </ul>
-                           <div id="containedBy_compact" class="facetTabbedContent compact active" data-label="compact"></div>
+                           <div id="containedBy_compact" class="facetTabbedContent compact active" data-label="compact"><a class="link_odd link_odd_elementSpec" href="../elements/measure.html" title="Unit of musical time consisting of a fixed number of note values of a given type, as determined by the prevailing meter, and delimited in musical notation by bar lines.">&lt;measure&gt;</a></div>
                            <div id="containedBy_class" class="facetTabbedContent class" data-label="by class">
                               <div class="classBox" title="model.controlEventLike.cmn">
                                  <div class="classHeading"><label class="classLabel"><a class="link_odd link_odd_modelClass" href="../model-classes/model.controlEventLike.cmn.html">model.controlEventLike.cmn</a></label><span class="classDesc">(MEI.cmn) Groups control events that appear in CMN.</span></div>
                                  <div class="classContent">
                                     <div class="classBox" title="model.measurePart">
                                        <div class="classHeading"><label class="classLabel"><a class="link_odd link_odd_modelClass" href="../model-classes/model.measurePart.html">model.measurePart</a></label><span class="classDesc">(MEI.cmn) Groups elements that may appear within a CMN measure.</span></div>
-                                       <div class="classContent"></div>
+                                       <div class="classContent">
+                                          <div class="def"><span class="ident" title="Unit of musical time consisting of a fixed number of note values of a given type, as determined by the prevailing meter, and delimited in musical notation by bar lines."><a class="link_odd link_odd_elementSpec" href="../elements/measure.html">&lt;measure&gt;</a></span><span class="desc">Unit of musical time consisting of a fixed number of note values of a given type,
+                                                as determined by the prevailing meter, and delimited in musical notation by bar lines.</span></div>
+                                       </div>
                                     </div>
                                  </div>
                               </div>
                            </div>
-                           <div id="containedBy_module" class="facetTabbedContent module" data-label="by module"></div>
+                           <div id="containedBy_module" class="facetTabbedContent module" data-label="by module">
+                              <div class="classBox" title="MEI.cmn">
+                                 <div class="classHeading"><label class="classLabel">MEI.cmn</label><span class="classDesc"></span></div>
+                                 <div class="classContent">
+                                    <div class="def"><span class="ident" title="Unit of musical time consisting of a fixed number of note values of a given type, as determined by the prevailing meter, and delimited in musical notation by bar lines."><a class="link_odd link_odd_elementSpec" href="../elements/measure.html">&lt;measure&gt;</a></span><span class="desc">Unit of musical time consisting of a fixed number of note values of a given type,
+                                          as determined by the prevailing meter, and delimited in musical notation by bar lines.</span></div>
+                                 </div>
+                              </div>
+                           </div>
                         </div>
                      </div>
                      <div id="mayContain" class="facet mayContain">
@@ -523,24 +533,16 @@
                         <div class="label">Remarks</div>
                         <div class="statement remarks">
                            
-                           <p>The <span class="att">@shape</span> attribute may be used to record whether the
-                              fermata is curved, square, or triangular, while <span class="att">@form</span> may be used to
-                              capture whether the fermata is "upright", i.e., has the curve or bracket above the
-                              dot, or
-                              inverted, i.e., has the curve or bracket below the dot. Other visual forms of a fermata
-                              may
-                              be indicated via the <span class="att">@altsym</span> attribute. The starting point of the
-                              fermata may be indicated by either a <span class="att">@startid</span>, <span class="att">@tstamp</span>, <span class="att">@tstamp.ges</span>, or <span class="att">@tstamp.real</span> attribute. It is a semantic error not to specify a starting point
-                              attribute.</p>
+                           <p>The <span class="att">@shape</span> attribute may be used to record whether the fermata is curved, square, or triangular,
+                              while <span class="att">@form</span> may be used to capture whether the fermata is "upright", i.e., has the curve or bracket
+                              above the dot, or inverted, i.e., has the curve or bracket below the dot. Other visual
+                              forms of a fermata may be indicated via the <span class="att">@altsym</span> attribute. The starting point of the fermata may be indicated by either a <span class="att">@startid</span>, <span class="att">@tstamp</span>, <span class="att">@tstamp.ges</span>, or <span class="att">@tstamp.real</span> attribute. It is a semantic error not to specify a starting point attribute.</p>
                            </div>
                      </div>
                      <div id="constraints" class="facet constraints">
                         <div class="label">Constraints</div>
                         <div class="statement constraints">
                            <p>
-                              <div class="constraint">
-                                 <div class="schematronText">Must have one of the attributes: startid, tstamp, tstamp.ges or tstamp.real.</div>
-                              </div>
                               <div class="constraint">
                                  <div class="schematronText">Must have one of the attributes: startid, tstamp, tstamp.ges or tstamp.real.</div>
                               </div>
@@ -552,25 +554,13 @@
                         <div class="statement declaration">
                            <div class="code" xml:space="preserve" data-lang="ODD"><code>
                                  <div class="indent indent1"><span data-indentation="1" class="element">&lt;elementSpec <span class="attribute">xmlns=</span><span class="attributevalue">"http://www.tei-c.org/ns/1.0"</span> <span class="attribute">rend=</span><span class="attributevalue">"add"</span> <span class="attribute">ident=</span><span class="attributevalue">"fermata"</span> <span class="attribute">module=</span><span class="attributevalue">"MEI.cmn"</span>&gt;</span><div class="indent indent2"><span data-indentation="2" class="element">&lt;desc <span class="attribute">rend=</span><span class="attributevalue">"replace"</span>&gt;</span>An indication placed over a note or rest to indicate that it should be held longer
-                                       than its
-                                       written value. May also occur over a bar line to indicate the end of a phrase or section.
-                                       Sometimes called a 'hold' or 'pause'.<span data-indentation="2" class="element">&lt;/desc&gt;</span></div>
+                                       than its written value. May also occur over a bar line to indicate the end of a phrase
+                                       or section. Sometimes called a 'hold' or 'pause'.<span data-indentation="2" class="element">&lt;/desc&gt;</span></div>
                                     <div class="indent indent2"><span data-indentation="2" class="element">&lt;classes&gt;</span><div class="indent indent3"><span data-indentation="3" class="element">&lt;memberOf <span class="attribute">key=</span><span class="attributevalue">"<a class="link_odd link_odd_attClass" href="../attribute-classes/att.common.html">att.common</a>"</span>/&gt;</span></div>
                                        <div class="indent indent3"><span data-indentation="3" class="element">&lt;memberOf <span class="attribute">key=</span><span class="attributevalue">"<a class="link_odd link_odd_attClass" href="../attribute-classes/att.fermata.log.html">att.fermata.log</a>"</span>/&gt;</span></div>
                                        <div class="indent indent3"><span data-indentation="3" class="element">&lt;memberOf <span class="attribute">key=</span><span class="attributevalue">"<a class="link_odd link_odd_attClass" href="../attribute-classes/att.fermata.vis.html">att.fermata.vis</a>"</span>/&gt;</span></div>
                                        <div class="indent indent3"><span data-indentation="3" class="element">&lt;memberOf <span class="attribute">key=</span><span class="attributevalue">"<a class="link_odd link_odd_modelClass" href="../model-classes/model.controlEventLike.cmn.html">model.controlEventLike.cmn</a>"</span>/&gt;</span></div><span data-indentation="2" class="element">&lt;/classes&gt;</span></div>
                                     <div class="indent indent2"><span data-indentation="2" class="element">&lt;content&gt;</span><div class="indent indent3"><span data-indentation="3" class="element">&lt;empty/&gt;</span></div><span data-indentation="2" class="element">&lt;/content&gt;</span></div>
-                                    <div class="indent indent2"><span data-indentation="2" class="element">&lt;constraintSpec <span class="attribute">ident=</span><span class="attributevalue">"fermata_start-type_attributes_required"</span> <span class="attribute">scheme=</span><span class="attributevalue">"schematron"</span>&gt;</span>
-                                       
-                                       <div class="indent indent3"><span data-indentation="3" class="element">&lt;constraint&gt;</span>
-                                          
-                                          <div class="indent indent4"><span data-indentation="4" class="element">&lt;sch:rule <span class="attribute">context=</span><span class="attributevalue">"mei:fermata"</span>&gt;</span>
-                                             
-                                             <div class="indent indent5"><span data-indentation="5" class="element">&lt;sch:assert <span class="attribute">test=</span><span class="attributevalue">"@startid or @tstamp or @tstamp.ges or @tstamp.real"</span>&gt;</span>Must have one of
-                                                the attributes: startid, tstamp, tstamp.ges or tstamp.real.<span data-indentation="5" class="element">&lt;/sch:assert&gt;</span></div>
-                                             <span data-indentation="4" class="element">&lt;/sch:rule&gt;</span></div>
-                                          <span data-indentation="3" class="element">&lt;/constraint&gt;</span></div>
-                                       <span data-indentation="2" class="element">&lt;/constraintSpec&gt;</span></div>
                                     <div class="indent indent2"><span data-indentation="2" class="element">&lt;constraintSpec <span class="attribute">ident=</span><span class="attributevalue">"fermata_start-type_attributes_required"</span> <span class="attribute">scheme=</span><span class="attributevalue">"schematron"</span>&gt;</span>
                                        
                                        <div class="indent indent3"><span data-indentation="3" class="element">&lt;constraint&gt;</span>
@@ -584,15 +574,10 @@
                                        <span data-indentation="2" class="element">&lt;/constraintSpec&gt;</span></div>
                                     <div class="indent indent2"><span data-indentation="2" class="element">&lt;remarks&gt;</span>
                                        
-                                       <div class="indent indent3"><span data-indentation="3" class="element">&lt;p&gt;</span>The <span data-indentation="4" class="element">&lt;att&gt;</span>shape<span data-indentation="4" class="element">&lt;/att&gt;</span> attribute may be used to record whether the
-                                          fermata is curved, square, or triangular, while <span data-indentation="4" class="element">&lt;att&gt;</span>form<span data-indentation="4" class="element">&lt;/att&gt;</span> may be used to
-                                          capture whether the fermata is "upright", i.e., has the curve or bracket above the
-                                          dot, or
-                                          inverted, i.e., has the curve or bracket below the dot. Other visual forms of a fermata
-                                          may
-                                          be indicated via the <span data-indentation="4" class="element">&lt;att&gt;</span>altsym<span data-indentation="4" class="element">&lt;/att&gt;</span> attribute. The starting point of the
-                                          fermata may be indicated by either a <span data-indentation="4" class="element">&lt;att&gt;</span>startid<span data-indentation="4" class="element">&lt;/att&gt;</span>, <span data-indentation="4" class="element">&lt;att&gt;</span>tstamp<span data-indentation="4" class="element">&lt;/att&gt;</span>, <span data-indentation="4" class="element">&lt;att&gt;</span>tstamp.ges<span data-indentation="4" class="element">&lt;/att&gt;</span>, or <span data-indentation="4" class="element">&lt;att&gt;</span>tstamp.real<span data-indentation="4" class="element">&lt;/att&gt;</span> attribute. It is a semantic error not to specify a starting point
-                                          attribute.<span data-indentation="3" class="element">&lt;/p&gt;</span></div>
+                                       <div class="indent indent3"><span data-indentation="3" class="element">&lt;p&gt;</span>The <span data-indentation="4" class="element">&lt;att&gt;</span>shape<span data-indentation="4" class="element">&lt;/att&gt;</span> attribute may be used to record whether the fermata is curved, square, or triangular,
+                                          while <span data-indentation="4" class="element">&lt;att&gt;</span>form<span data-indentation="4" class="element">&lt;/att&gt;</span> may be used to capture whether the fermata is "upright", i.e., has the curve or bracket
+                                          above the dot, or inverted, i.e., has the curve or bracket below the dot. Other visual
+                                          forms of a fermata may be indicated via the <span data-indentation="4" class="element">&lt;att&gt;</span>altsym<span data-indentation="4" class="element">&lt;/att&gt;</span> attribute. The starting point of the fermata may be indicated by either a <span data-indentation="4" class="element">&lt;att&gt;</span>startid<span data-indentation="4" class="element">&lt;/att&gt;</span>, <span data-indentation="4" class="element">&lt;att&gt;</span>tstamp<span data-indentation="4" class="element">&lt;/att&gt;</span>, <span data-indentation="4" class="element">&lt;att&gt;</span>tstamp.ges<span data-indentation="4" class="element">&lt;/att&gt;</span>, or <span data-indentation="4" class="element">&lt;att&gt;</span>tstamp.real<span data-indentation="4" class="element">&lt;/att&gt;</span> attribute. It is a semantic error not to specify a starting point attribute.<span data-indentation="3" class="element">&lt;/p&gt;</span></div>
                                        <span data-indentation="2" class="element">&lt;/remarks&gt;</span></div><span data-indentation="1" class="element">&lt;/elementSpec&gt;</span></div></code></div>
                         </div>
                      </div>
@@ -600,7 +585,7 @@
                </section>
             </div>
             <div class="column col-4 hide-md">
-               <div id="guidelinesVersion"><span class="versionLabel">MEI Version: </span><span id="versionID">6.0-dev+basic</span><span class="gitLink">(<a href="https://github.com/music-encoding/music-encoding/commit/9b0a3fe437eba210e542632efcf136503365687a" target="_blank" rel="noopener noreferrer">#9b0a3fe</a>)</span></div>
+               <div id="guidelinesVersion"><span class="versionLabel">MEI Version: </span><span id="versionID">6.0-dev+basic</span><span class="gitLink">(<a href="https://github.com/music-encoding/music-encoding/commit/f50009bb1b55fd6dfc5b6ce81ee8ddf903c718c4" target="_blank" rel="noopener noreferrer">#f50009b</a>)</span></div>
                <form>
                   <div class="search_group"><input name="q" id="search_input" class="search_input" title="At least 3 characters" type="text"><button type="submit" id="submitSearchButtonSide" class="search_button"><span class="search_icon">⚲</span></button></div>
                </form>
